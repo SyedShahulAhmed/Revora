@@ -38,14 +38,12 @@ const ProjectSchema = new Schema<IProject>(
       required: true,
       index: true,
     },
-
     title: {
       type: String,
       required: true,
       trim: true,
       maxlength: 80,
     },
-
     slug: {
       type: String,
       required: true,
@@ -54,73 +52,59 @@ const ProjectSchema = new Schema<IProject>(
       trim: true,
       index: true,
     },
-
     shortDescription: {
       type: String,
       required: true,
       maxlength: 180,
       trim: true,
     },
-
     description: {
       type: String,
       required: true,
     },
-
     category: {
       type: String,
       required: true,
     },
-
     techStack: {
       type: [String],
       default: [],
     },
-
     githubUrl: {
       type: String,
       required: true,
     },
-
     demoUrl: {
       type: String,
     },
-
     docsUrl: {
       type: String,
     },
-
     videoUrl: {
       type: String,
     },
-
     coverImage: {
       type: String,
       required: true,
     },
-
     gallery: {
       type: [String],
       default: [],
     },
-
     averageRating: {
       type: Number,
       default: 0,
       min: 0,
       max: 5,
     },
-
     reviewCount: {
       type: Number,
       default: 0,
     },
-
     views: {
       type: Number,
       default: 0,
     },
-
     status: {
       type: String,
       enum: ["draft", "published"],

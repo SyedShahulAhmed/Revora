@@ -7,7 +7,6 @@ const userSchema = new Schema(
       required: true,
       trim: true,
     },
-
     username: {
       type: String,
       required: true,
@@ -15,7 +14,6 @@ const userSchema = new Schema(
       lowercase: true,
       trim: true,
     },
-
     email: {
       type: String,
       required: true,
@@ -23,32 +21,26 @@ const userSchema = new Schema(
       lowercase: true,
       trim: true,
     },
-
     password: {
       type: String,
       required: true,
     },
-
     avatar: {
       type: String,
       default: "",
     },
-
     bio: {
       type: String,
       default: "",
     },
-
     githubUrl: {
       type: String,
       default: "",
     },
-
     portfolioUrl: {
       type: String,
       default: "",
     },
-
     reputation: {
       type: Number,
       default: 0,
